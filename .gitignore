@@ -1,0 +1,15 @@
+# Composer dependencies — run "composer install" after cloning to regenerate
+/vendor/
+
+# Real secrets — never commit this file
+mail_config.php
+
+# User-uploaded movie posters/images at runtime (keep the folder, ignore its contents)
+uploads/movies/*
+!uploads/movies/.gitkeep
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
